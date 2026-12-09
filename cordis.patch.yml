@@ -1,0 +1,12 @@
+# Dev server ports for DeepSeek Harness.
+#
+# `dsh plugin add` registers this package's `dsh.bundle` manifest, so the
+# plugin mounts without an extra command-line option. It does nothing on a
+# machine without the `~/.dev/bin/dev` command. The README lists every setting.
+
+- insert:
+    - id: dev-ports
+      name: '@natgurlain/dsh-dev-ports'
+      config:
+        register: true
+        watchCommands: true
