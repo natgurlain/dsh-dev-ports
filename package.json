@@ -1,7 +1,7 @@
 {
   "name": "@natgurlain/dsh-dev-ports",
   "description": "Dev server ports for DeepSeek Harness: agents take ports from your machine's port registry and give you friendly URLs",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Nat Gurlain",
   "license": "MIT",
   "homepage": "https://github.com/natgurlain/dsh-dev-ports#readme",
